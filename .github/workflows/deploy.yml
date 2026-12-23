@@ -18,6 +18,9 @@ jobs:
     name: Continuous Integration
     runs-on: ubuntu-latest
 
+    env:
+      API_KEY: ${{ vars.API_KEY }}
+
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
