@@ -11,15 +11,15 @@ on:
 permissions:
   contents: read
 
+env:
+  API_KEY: ${{ vars.API_KEY }}
+
 jobs:
 
   # JOB 1: Continuous Integration
   ci:
     name: Continuous Integration
     runs-on: ubuntu-latest
-
-    env:
-      API_KEY: ${{ vars.API_KEY }}
 
     steps:
       - name: Checkout repository
